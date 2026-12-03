@@ -1,0 +1,96 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+/* FONDO GENERAL - UBICACIÓN: TODA LA PÁGINA - Imagen fondo-nettmi.jpg */
+body{
+background:#0D1E8A url('img/fondo-nettmi.jpg') no-repeat center center fixed;
+background-size:cover;
+color:#fff;
+line-height:1.6;
+}h2{color:#FFC400;margin-bottom:15px;font-size:24px} /* TITULOS AMARILLOS - Tamaño 24px - En todas las secciones */
+
+/* ========== HEADER = BARRA DE ARRIBA PEGADA ========== */
+header{padding:8px 3%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(13,30,138,.95);backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid rgba(255,196,0,.4)}
+
+/* LOGO NeTTmi - UBICACIÓN: ARRIBA A LA IZQUIERDA - Tamaño: 150px de alto */
+.logo-nettmi{height:150px;width:auto;background:#fff;padding:4px 8px;border-radius:10px;object-fit:contain;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+
+/* LOGO MARCA - UBICACIÓN: ARRIBA A LA DERECHA - Junto al botón Soy Taxista */
+.logo-marca-area{display:flex;align-items:center;gap:8px}
+/* LOGO DE TU MARCA EP - UBICACIÓN: SUPERIOR DERECHO - Tamaño: 150px de alto */
+.logo-marca{height:150px;width:auto;background:#fff;padding:3px 6px;border-radius:8px;object-fit:contain}
+/* BOTÓN ROJO CHICO - UBICACIÓN: ARRIBA A LA DERECHA al lado de tu marca */
+.btn-rojo-small{background:#FF2D2D;color:#fff;padding:8px 14px;border-radius:50px;font-weight:900;text-decoration:none;font-size:12px}
+
+/* MENÚ - UBICACIÓN: EN MEDIO DEL HEADER - Tamaño letra: 13px */
+nav a{color:#E8EBFF;text-decoration:none;margin:0 10px;font-size:13px;font-weight:700}
+nav a:hover{color:#FFC400}
+
+/* ========== HERO = PRIMERA PANTALLA AZUL ========== */
+.hero{text-align:center;
+padding:25px 5% 30px;
+background:linear-gradient(rgba(13,30,138,.55), rgba(8,20,94,.75)), url('img/fondo-nettmi.jpg');
+background-size:cover;
+background-position:center;
+}
+/* ETIQUETA AMARILLA - UBICACIÓN: ARRIBA DEL LOGO GRANDE - Tamaño letra 12px */
+.hero-badge{background:rgba(255,196,0,.15);border:1px solid #FFC400;color:#FFC400;padding:6px 12px;border-radius:50px;display:inline-block;font-size:12px;font-weight:800;margin-bottom:10px}
+/* LOGO GRANDE EN EL CENTRO - UBICACIÓN: EN MEDIO DE LA PRIMERA PANTALLA - Tamaño: 220px de alto */
+.hero-logo-grande{height:220px;width:auto;background:#fff;padding:8px 14px;border-radius:16px;object-fit:contain;display:block;margin:0 auto 10px;box-shadow:0 10px 20px rgba(0,0,0,.35)}
+/* TITULO PRINCIPAL - UBICACIÓN: ABAJO DEL LOGO GRANDE - Tamaño: 32px */
+.hero h1{font-size:32px;line-height:1.05}
+.hero h1 span{color:#FFC400}
+/* TEXTO DEBAJO DEL TITULO - Tamaño: 16px */
+.hero p{font-size:16px;color:#DDE2FF;margin:10px auto 18px}
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* BOTÓN ROJO GRANDE SOY TAXISTA - UBICACIÓN: EN MEDIO - Tamaño letra 14px */
+.btn-rojo{background:linear-gradient(135deg,#FF2D2D,#FF5A5A);color:#fff;padding:11px 20px;border-radius:50px;font-weight:900;text-decoration:none;display:inline-block;box-shadow:0 10px 25px rgba(255,45,45,.4);font-size:14px}
+/* BOTÓN BORDE AMARILLO ¿QUÉ ES? - UBICACIÓN: AL LADO DEL ROJO - Tamaño letra 14px */
+.btn-borde{border:2px solid #FFC400;color:#FFC400;padding:10px 20px;border-radius:50px;font-weight:900;text-decoration:none;display:inline-block;font-size:14px}
+
+/* ========== SECCIONES GENERALES ========== */
+section{padding:30px 5%;max-width:1000px;margin:auto} /* Ancho máximo de la página: 1000px, centrado */
+/* TARJETAS BLANCAS - UBICACIÓN: TODAS LAS SECCIONES - Tamaño padding 18px */
+.card{background:#fff;color:#1226AA;border-radius:16px;padding:18px;margin:10px 0;box-shadow:0 10px 20px rgba(0,0,0,.2)}
+.card.modern{position:relative;overflow:hidden}
+.card.modern:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#1226AA,#FFC400,#FF2D2D)}
+/* NUMEROS AZULES 1,2,3 - UBICACIÓN: DENTRO DE CADA TARJETA - Tamaño: 36px x 36px */
+.num{width:36px;height:36px;background:#1226AA;color:#FFC400;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;margin-bottom:10px}
+/* TITULO DENTRO DE TARJETA - Tamaño: 17px */
+.card h3{color:#1226AA;margin-bottom:6px;font-size:17px}
+/* TEXTO DENTRO DE TARJETA - Tamaño: 14px */
+.card p{color:#444;font-size:14px}
+/* CUADRÍCULA - UBICACIÓN: SECCIÓN ¿CÓMO FUNCIONA? - 3 columnas */
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+/* CUADRO AMARILLO AVISO - UBICACIÓN: ABAJO DE ¿CÓMO FUNCIONA? - Tamaño letra 14px */
+.note{background:#FFC400;color:#1226AA;padding:14px;border-radius:12px;margin-top:14px;font-weight:800;text-align:center;font-size:14px}
+.highlight{border:2px solid #FFC400}
+ul{list-style:none}
+ul li{padding:6px 0;border-bottom:1px solid #eee;color:#1226AA;font-weight:600;font-size:14px}
+ul li:before{content:"✓ ";color:#FF2D2D;font-weight:900}
+.small{font-size:12px;color:#777 !important}
+footer{background:#08145E;text-align:center;padding:25px 5%;color:#C9D0FF;font-size:13px}
+footer a,.card a{color:#FF2D2D;font-weight:800}
+
+/* ========== IMAGENES DE ¿CÓMO FUNCIONA? ========== */
+.paso{overflow:hidden;padding:0 !important}
+/* IMAGEN DE PASO 1,2,3,4 - UBICACIÓN: ARRIBA DE CADA TARJETA - Tamaño: Ancho 100% de la tarjeta, Alto 180px */
+.paso-img{width:100%;height:180px;object-fit:cover;display:block}
+/* NUMERO DENTRO DE PASO - UBICACIÓN: ABAJO DE LA IMAGEN - Tamaño: 34px x 34px */
+.paso-num{width:34px;height:34px;background:#1226AA;color:#FFC400;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin:12px 0 8px 14px}
+.paso h3{padding:0 14px}
+.paso p{padding:0 14px 6px;font-size:13px}
+.paso p:last-child{padding-bottom:14px}
+.paso.horizontal{display:flex;align-items:center;gap:14px;padding:14px !important}
+/* IMAGEN PASO 5 CALIFICA - UBICACIÓN: A LA IZQUIERDA DEL TEXTO - Tamaño: 180px de ancho x 80px de alto */
+.paso-img-small{width:180px;height:80px;object-fit:cover;border-radius:10px}
+
+/* ========== CELULAR - CUANDO SE VE EN TELÉFONO ========== */
+@media(max-width:800px){
+nav{display:none} /* Menú se esconde en celular */
+.logo-nettmi{height:38px} /* Logo NeTTmi en celular: 38px - ARRIBA IZQUIERDA */
+.logo-marca{height:30px} /* Logo marca en celular: 30px - ARRIBA DERECHA */
+.hero-logo-grande{height:75px} /* Logo grande en celular: 75px - EN MEDIO */
+.hero h1{font-size:26px}
+.grid{grid-template-columns:1fr} /* En celular 1 columna, no 3 */
+.paso-img{height:130px} /* Imagen pasos en celular: 130px de alto */
+.paso-img-small{width:100%;height:130px} /* Imagen paso 5 en celular: ocupa todo el ancho */
+}
