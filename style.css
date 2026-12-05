@@ -1,96 +1,98 @@
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-/* FONDO GENERAL - UBICACIÓN: TODA LA PÁGINA - Imagen fondo-nettmi.jpg */
-body{
-background:#0D1E8A url('img/fondo-nettmi.jpg') no-repeat center center fixed;
-background-size:cover;
-color:#fff;
-line-height:1.6;
-}h2{color:#FFC400;margin-bottom:15px;font-size:24px} /* TITULOS AMARILLOS - Tamaño 24px - En todas las secciones */
-
-/* ========== HEADER = BARRA DE ARRIBA PEGADA ========== */
-header{padding:8px 3%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(13,30,138,.95);backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid rgba(255,196,0,.4)}
-
-/* LOGO NeTTmi - UBICACIÓN: ARRIBA A LA IZQUIERDA - Tamaño: 150px de alto */
-.logo-nettmi{height:150px;width:auto;background:#fff;padding:4px 8px;border-radius:10px;object-fit:contain;box-shadow:0 5px 15px rgba(0,0,0,.3)}
-
-/* LOGO MARCA - UBICACIÓN: ARRIBA A LA DERECHA - Junto al botón Soy Taxista */
-.logo-marca-area{display:flex;align-items:center;gap:8px}
-/* LOGO DE TU MARCA EP - UBICACIÓN: SUPERIOR DERECHO - Tamaño: 150px de alto */
-.logo-marca{height:150px;width:auto;background:#fff;padding:3px 6px;border-radius:8px;object-fit:contain}
-/* BOTÓN ROJO CHICO - UBICACIÓN: ARRIBA A LA DERECHA al lado de tu marca */
-.btn-rojo-small{background:#FF2D2D;color:#fff;padding:8px 14px;border-radius:50px;font-weight:900;text-decoration:none;font-size:12px}
-
-/* MENÚ - UBICACIÓN: EN MEDIO DEL HEADER - Tamaño letra: 13px */
-nav a{color:#E8EBFF;text-decoration:none;margin:0 10px;font-size:13px;font-weight:700}
-nav a:hover{color:#FFC400}
-
-/* ========== HERO = PRIMERA PANTALLA AZUL ========== */
-.hero{text-align:center;
-padding:25px 5% 30px;
-background:linear-gradient(rgba(13,30,138,.55), rgba(8,20,94,.75)), url('img/fondo-nettmi.jpg');
-background-size:cover;
-background-position:center;
+:root{
+  --azul:#0D1E8A; --azul-oscuro:#08145E; --azul-texto:#1226AA;
+  --amarillo:#FFC400; --rojo:#FF2D2D; --gris:#F6F7FB; --texto:#3A3F4A;
+  --sombra:0 8px 30px rgba(0,0,0,.12);
+  --trans:.35s cubic-bezier(.4,0,.2,1);
 }
-/* ETIQUETA AMARILLA - UBICACIÓN: ARRIBA DEL LOGO GRANDE - Tamaño letra 12px */
-.hero-badge{background:rgba(255,196,0,.15);border:1px solid #FFC400;color:#FFC400;padding:6px 12px;border-radius:50px;display:inline-block;font-size:12px;font-weight:800;margin-bottom:10px}
-/* LOGO GRANDE EN EL CENTRO - UBICACIÓN: EN MEDIO DE LA PRIMERA PANTALLA - Tamaño: 220px de alto */
-.hero-logo-grande{height:220px;width:auto;background:#fff;padding:8px 14px;border-radius:16px;object-fit:contain;display:block;margin:0 auto 10px;box-shadow:0 10px 20px rgba(0,0,0,.35)}
-/* TITULO PRINCIPAL - UBICACIÓN: ABAJO DEL LOGO GRANDE - Tamaño: 32px */
-.hero h1{font-size:32px;line-height:1.05}
-.hero h1 span{color:#FFC400}
-/* TEXTO DEBAJO DEL TITULO - Tamaño: 16px */
-.hero p{font-size:16px;color:#DDE2FF;margin:10px auto 18px}
-.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-/* BOTÓN ROJO GRANDE SOY TAXISTA - UBICACIÓN: EN MEDIO - Tamaño letra 14px */
-.btn-rojo{background:linear-gradient(135deg,#FF2D2D,#FF5A5A);color:#fff;padding:11px 20px;border-radius:50px;font-weight:900;text-decoration:none;display:inline-block;box-shadow:0 10px 25px rgba(255,45,45,.4);font-size:14px}
-/* BOTÓN BORDE AMARILLO ¿QUÉ ES? - UBICACIÓN: AL LADO DEL ROJO - Tamaño letra 14px */
-.btn-borde{border:2px solid #FFC400;color:#FFC400;padding:10px 20px;border-radius:50px;font-weight:900;text-decoration:none;display:inline-block;font-size:14px}
-
-/* ========== SECCIONES GENERALES ========== */
-section{padding:30px 5%;max-width:1000px;margin:auto} /* Ancho máximo de la página: 1000px, centrado */
-/* TARJETAS BLANCAS - UBICACIÓN: TODAS LAS SECCIONES - Tamaño padding 18px */
-.card{background:#fff;color:#1226AA;border-radius:16px;padding:18px;margin:10px 0;box-shadow:0 10px 20px rgba(0,0,0,.2)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter','Segoe UI',Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--azul);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h2{color:var(--amarillo);margin-bottom:12px;font-size:28px;font-weight:900;text-align:center;text-transform:uppercase;letter-spacing:.6px}
+h2 + p{text-align:center;color:#DDE2FF;font-size:15px;margin-bottom:24px}
+header{padding:12px 4%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(13,30,138,.92);backdrop-filter:blur(12px);z-index:100;border-bottom:1px solid rgba(255,255,255,.08);transition:padding var(--trans),background var(--trans),box-shadow var(--trans)}
+header.scrolled{padding:8px 4%;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.logo-nettmi{height:44px;width:auto;background:#fff;padding:6px 12px;border-radius:12px;object-fit:contain;transition:transform var(--trans)}
+.logo-nettmi:hover{transform:scale(1.05) rotate(-1deg)}
+.logo-marca-area{display:flex;align-items:center;gap:10px}
+.logo-marca{height:40px;width:auto;background:#fff;padding:5px 10px;border-radius:10px;object-fit:contain;transition:transform var(--trans)}
+.logo-marca:hover{transform:scale(1.05)}
+.btn-rojo-small{background:var(--rojo);color:#fff;padding:10px 18px;border-radius:50px;font-weight:800;text-decoration:none;font-size:12.5px;letter-spacing:.3px;transition:all var(--trans)}
+.btn-rojo-small:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,45,45,.45)}
+.btn-rojo-small:active{transform:scale(.96)}
+nav a{color:#E8EBFF;text-decoration:none;margin:0 12px;font-size:13.5px;font-weight:700;position:relative;transition:color var(--trans)}
+nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--amarillo);transition:width var(--trans)}
+nav a:hover{color:var(--amarillo)}
+nav a:hover::after{width:100%}
+.hero{text-align:center;padding:56px 5% 60px;background:linear-gradient(180deg, rgba(13,30,138,.88), rgba(8,20,94,.96)), url('img/fondo-nettmi.jpg');background-size:cover;background-position:center;animation:heroIn .8s ease both}
+@keyframes heroIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulseAmarillo{0%{box-shadow:0 0 0 0 rgba(255,196,0,.5)}100%{box-shadow:0 0 0 12px rgba(255,196,0,0)}}
+.hero-badge{background:rgba(255,196,0,.14);border:1px solid rgba(255,196,0,.6);color:var(--amarillo);padding:8px 16px;border-radius:50px;display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:18px;animation:pulseAmarillo 2s infinite}
+.hero-logo-grande{height:96px;width:auto;background:#fff;padding:12px 18px;border-radius:18px;object-fit:contain;display:block;margin:0 auto 18px;box-shadow:0 16px 32px rgba(0,0,0,.28);animation:float 3.5s ease-in-out infinite}
+.hero h1{font-size:42px;line-height:1.05;font-weight:900;letter-spacing:-.5px}
+.hero h1 span{color:var(--amarillo);display:inline-block;animation:float 3s ease-in-out infinite}
+.hero p{font-size:17px;color:#DDE2FF;margin:14px auto 26px;max-width:640px}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-rojo{background:var(--rojo);color:#fff;padding:14px 28px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;font-size:14px;box-shadow:0 10px 22px rgba(255,45,45,.28);transition:all var(--trans);position:relative;overflow:hidden}
+.btn-rojo:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 30px rgba(255,45,45,.45)}
+.btn-rojo:active{transform:scale(.97)}
+.btn-rojo::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn-rojo:hover::after{left:130%}
+.btn-borde{border:1.5px solid var(--amarillo);color:var(--amarillo);padding:13px 26px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;font-size:14px;background:rgba(255,196,0,.06);transition:all var(--trans)}
+.btn-borde:hover{background:var(--amarillo);color:var(--azul-texto);transform:translateY(-3px);box-shadow:0 12px 24px rgba(255,196,0,.3)}
+.hero .sub{margin-top:18px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#AAB0E8}
+section{padding:48px 5%;max-width:1060px;margin:auto}
+.card{background:#fff;color:var(--azul-texto);border-radius:20px;padding:30px;margin:14px 0;box-shadow:var(--sombra);border:1px solid rgba(0,0,0,.04);transition:transform var(--trans),box-shadow var(--trans)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
 .card.modern{position:relative;overflow:hidden}
-.card.modern:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#1226AA,#FFC400,#FF2D2D)}
-/* NUMEROS AZULES 1,2,3 - UBICACIÓN: DENTRO DE CADA TARJETA - Tamaño: 36px x 36px */
-.num{width:36px;height:36px;background:#1226AA;color:#FFC400;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;margin-bottom:10px}
-/* TITULO DENTRO DE TARJETA - Tamaño: 17px */
-.card h3{color:#1226AA;margin-bottom:6px;font-size:17px}
-/* TEXTO DENTRO DE TARJETA - Tamaño: 14px */
-.card p{color:#444;font-size:14px}
-/* CUADRÍCULA - UBICACIÓN: SECCIÓN ¿CÓMO FUNCIONA? - 3 columnas */
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-/* CUADRO AMARILLO AVISO - UBICACIÓN: ABAJO DE ¿CÓMO FUNCIONA? - Tamaño letra 14px */
-.note{background:#FFC400;color:#1226AA;padding:14px;border-radius:12px;margin-top:14px;font-weight:800;text-align:center;font-size:14px}
-.highlight{border:2px solid #FFC400}
+.card.modern:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--azul),var(--amarillo),var(--rojo));transition:height var(--trans)}
+.card.modern:hover:before{height:7px}
+.num{width:38px;height:38px;background:var(--azul-texto);color:var(--amarillo);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;margin-bottom:12px;transition:all var(--trans)}
+.card:hover .num{transform:rotate(360deg) scale(1.1);background:var(--rojo);color:#fff}
+.card h3{color:var(--azul-texto);margin-bottom:8px;font-size:19px;font-weight:800}
+.card p{color:var(--texto);font-size:15px;line-height:1.65}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.grid .card:nth-child(1){animation:cardUp .6s .1s both}
+.grid .card:nth-child(2){animation:cardUp .6s .2s both}
+.grid .card:nth-child(3){animation:cardUp .6s .3s both}
+@keyframes cardUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.note{background:var(--amarillo);color:var(--azul-texto);padding:18px;border-radius:14px;margin-top:18px;font-weight:800;text-align:center;font-size:14px;line-height:1.5;transition:transform var(--trans)}
+.note:hover{transform:scale(1.02)}
 ul{list-style:none}
-ul li{padding:6px 0;border-bottom:1px solid #eee;color:#1226AA;font-weight:600;font-size:14px}
-ul li:before{content:"✓ ";color:#FF2D2D;font-weight:900}
-.small{font-size:12px;color:#777 !important}
-footer{background:#08145E;text-align:center;padding:25px 5%;color:#C9D0FF;font-size:13px}
-footer a,.card a{color:#FF2D2D;font-weight:800}
-
-/* ========== IMAGENES DE ¿CÓMO FUNCIONA? ========== */
-.paso{overflow:hidden;padding:0 !important}
-/* IMAGEN DE PASO 1,2,3,4 - UBICACIÓN: ARRIBA DE CADA TARJETA - Tamaño: Ancho 100% de la tarjeta, Alto 180px */
-.paso-img{width:100%;height:180px;object-fit:cover;display:block}
-/* NUMERO DENTRO DE PASO - UBICACIÓN: ABAJO DE LA IMAGEN - Tamaño: 34px x 34px */
-.paso-num{width:34px;height:34px;background:#1226AA;color:#FFC400;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin:12px 0 8px 14px}
-.paso h3{padding:0 14px}
-.paso p{padding:0 14px 6px;font-size:13px}
-.paso p:last-child{padding-bottom:14px}
-.paso.horizontal{display:flex;align-items:center;gap:14px;padding:14px !important}
-/* IMAGEN PASO 5 CALIFICA - UBICACIÓN: A LA IZQUIERDA DEL TEXTO - Tamaño: 180px de ancho x 80px de alto */
-.paso-img-small{width:180px;height:80px;object-fit:cover;border-radius:10px}
-
-/* ========== CELULAR - CUANDO SE VE EN TELÉFONO ========== */
+ul li{padding:10px 0;border-bottom:1px solid #EEF0F5;color:var(--azul-texto);font-weight:600;font-size:14.5px;transition:all .25s}
+ul li:hover{padding-left:8px;background:#FFF8D6}
+ul li:last-child{border-bottom:none}
+ul li:before{content:"✓ ";color:var(--rojo);font-weight:900}
+.small{font-size:12.5px;color:#8A8F9E !important;line-height:1.6}
+footer{background:var(--azul-oscuro);text-align:center;padding:32px 5%;color:#C9D0FF;font-size:13px;line-height:1.8}
+footer a,.card a{color:var(--rojo);font-weight:800;text-decoration:none;transition:color var(--trans)}
+footer a:hover,.card a:hover{color:var(--azul-texto)}
+.paso{overflow:hidden;padding:0 !important;transition:all var(--trans)}
+.paso:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 18px 38px rgba(0,0,0,.22)}
+.paso-img{width:100%;height:180px;object-fit:cover;display:block;transition:transform .6s ease}
+.paso:hover .paso-img{transform:scale(1.08)}
+.paso-num{width:36px;height:36px;background:var(--azul-texto);color:var(--amarillo);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin:16px 0 10px 18px;transition:all var(--trans)}
+.paso:hover .paso-num{background:var(--amarillo);color:var(--azul-texto);transform:scale(1.15)}
+.paso h3{padding:0 18px}
+.paso p{padding:0 18px 6px;font-size:14px}
+.paso p:last-child{padding-bottom:18px}
+.paso.horizontal{display:flex;align-items:center;gap:18px;padding:20px !important}
+.paso-img-small{width:190px;height:120px;object-fit:cover;border-radius:12px;transition:transform var(--trans)}
+.paso.horizontal:hover .paso-img-small{transform:scale(1.05) rotate(-1deg)}
+.whats-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:200;box-shadow:0 10px 25px rgba(37,211,102,.45);animation:float 2.5s ease-in-out infinite;transition:transform var(--trans)}
+.whats-float:hover{transform:scale(1.12)}
 @media(max-width:800px){
-nav{display:none} /* Menú se esconde en celular */
-.logo-nettmi{height:38px} /* Logo NeTTmi en celular: 38px - ARRIBA IZQUIERDA */
-.logo-marca{height:30px} /* Logo marca en celular: 30px - ARRIBA DERECHA */
-.hero-logo-grande{height:75px} /* Logo grande en celular: 75px - EN MEDIO */
-.hero h1{font-size:26px}
-.grid{grid-template-columns:1fr} /* En celular 1 columna, no 3 */
-.paso-img{height:130px} /* Imagen pasos en celular: 130px de alto */
-.paso-img-small{width:100%;height:130px} /* Imagen paso 5 en celular: ocupa todo el ancho */
+  nav{display:none}
+  .logo-nettmi{height:38px}
+  .logo-marca{height:34px}
+  .hero{padding:38px 5% 42px}
+  .hero-logo-grande{height:78px}
+  .hero h1{font-size:30px}
+  .hero p{font-size:15.5px}
+  .grid{grid-template-columns:1fr}
+  .paso-img{height:160px}
+  .paso-img-small{width:100%;height:150px}
+  .paso.horizontal{flex-direction:column;align-items:flex-start}
+  section{padding:34px 5%}
+  h2{font-size:22px}
 }
