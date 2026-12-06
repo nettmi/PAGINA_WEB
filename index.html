@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NeTTmi conecta pasajeros con taxistas autorizados en Hidalgo. Conoce cómo funciona nuestra plataforma digital.">
+<meta name="theme-color" content="#0D1E8A">
 <title>NeTTmi - Plataforma Digital</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,14 +15,15 @@
     <img src="logo-nettmi.png" alt="NeTTmi" class="logo-nettmi">
     <img src="logo-marca.png" alt="EP" class="logo-marca">
   </div>
-  <nav>
+  <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
+  <nav id="menu-principal">
     <a href="#inicio">Inicio</a>
     <a href="#que-es">¿Qué es?</a>
     <a href="#como-funciona">Cómo funciona</a>
     <a href="#taxistas">Taxistas</a>
     <a href="#contacto">Contacto</a>
   </nav>
-  <a href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank" class="btn-rojo-small"></a>
+  <a href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank" rel="noopener noreferrer" class="btn-rojo-small">PEDIR TAXI</a>
 </header>
 
 <section class="hero" id="inicio">
@@ -29,7 +32,7 @@
   <h1>NeTTmi <span>Plataforma Digital</span></h1>
   <p>Conecta pasajeros con taxistas autorizados<br>Tarifa clara antes de viajar. Taxistas con documentos vigentes.</p>
   <div class="hero-btns">
-    <a href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank" class="btn-rojo">🚕 PEDIR LINK PARA DESCARGA AHORA</a>
+    <a href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank" rel="noopener noreferrer" class="btn-rojo">🚕 PEDIR LINK PARA DESCARGA AHORA</a>
     <a href="#que-es" class="btn-borde">¿QUÉ ES NeTTmi?</a>
   </div>
   <p class="sub">Plataforma 100% Mexicana • Sin comisión en piloto</p>
@@ -145,8 +148,28 @@
 <a class="whats-float" href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank">💬</a>
 
 <script>
+const header = document.querySelector('header');
+const menuToggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('#menu-principal');
+
 window.addEventListener('scroll', () => {
-  document.querySelector('header').classList.toggle('scrolled', window.scrollY > 30);
+  header.classList.toggle('scrolled', window.scrollY > 30);
+});
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = header.classList.toggle('menu-open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+  menuToggle.textContent = isOpen ? '✕' : '☰';
+});
+
+menu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    header.classList.remove('menu-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Abrir menú');
+    menuToggle.textContent = '☰';
+  });
 });
 </script>
 </body>
