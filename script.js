@@ -1,2 +1,2 @@
-// NeTTmi - Archivo JS listo para después conectar WhatsApp / Registro
+// NeTTmi - interacciones de navegación
 console.log("NeTTmi cargado correctamente");
