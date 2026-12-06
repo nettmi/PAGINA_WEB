@@ -96,3 +96,39 @@ footer a:hover,.card a:hover{color:var(--azul-texto)}
   section{padding:34px 5%}
   h2{font-size:22px}
 }
+
+/* Ajustes de presentación web y navegación adaptable */
+header{gap:18px}
+header nav{display:flex;align-items:center;justify-content:center;flex:1}
+.btn-rojo-small{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.menu-toggle{display:none;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:10px;padding:8px 12px;font-size:22px;line-height:1;cursor:pointer}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.grid .card{min-width:0}
+.paso p{overflow-wrap:break-word}
+section{scroll-margin-top:92px}
+#que-es .card{text-align:center}
+#que-es .card p+p{margin-top:10px}
+.hero{min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero-btns a{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-offset:4px}
+@media(max-width:800px){
+  header{position:sticky;flex-wrap:wrap;gap:10px;padding:10px 4%}
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;order:2}
+  header nav{display:none;position:absolute;top:100%;left:0;right:0;flex:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 5% 16px;background:rgba(8,20,94,.98);border-top:1px solid rgba(255,255,255,.12);box-shadow:0 16px 24px rgba(0,0,0,.2)}
+  header.menu-open nav{display:flex}
+  header nav a{padding:12px 8px;margin:0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .btn-rojo-small{order:3;padding:9px 13px;font-size:11px}
+  .logo-marca-area{gap:7px}
+  .grid{grid-template-columns:1fr;gap:14px}
+  .hero{min-height:0}
+  section{scroll-margin-top:78px}
+}
+@media(max-width:420px){
+  .logo-nettmi{height:32px;padding:4px 8px}
+  .logo-marca{height:30px;padding:4px 7px}
+  .btn-rojo-small{font-size:10px;padding:8px 10px}
+  .hero h1{font-size:28px}
+  .hero-btns{width:100%}
+  .hero-btns a{width:100%;text-align:center}
+  .card{padding:22px}
+}
