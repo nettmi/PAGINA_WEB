@@ -132,3 +132,64 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-o
   .hero-btns a{width:100%;text-align:center}
   .card{padding:22px}
 }
+
+
+/* DESCARGA DIRECTA DE NETTMI DESDE CLOUDFLARE R2 */
+.btn-descargar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px 25px;
+  background: #168B45;
+  color: #fff;
+  border: 1px solid #168B45;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 5px 18px rgba(22,139,69,.25);
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.btn-descargar:hover {
+  background: #116D36;
+  border-color: #116D36;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(22,139,69,.32);
+}
+
+.btn-descargar:focus-visible {
+  outline: 3px solid #FFC400;
+  outline-offset: 4px;
+}
+
+.btn-descargar .icono-descarga {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.btn-descargar .texto-descarga {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.btn-descargar .texto-descarga strong {
+  font-size: 15px;
+}
+
+.btn-descargar .texto-descarga small {
+  font-size: 11px;
+  font-weight: 400;
+  color: #e9ffef;
+}
+
+@media (max-width: 600px) {
+  .btn-descargar {
+    width: 100%;
+    max-width: 340px;
+    box-sizing: border-box;
+  }
+}
