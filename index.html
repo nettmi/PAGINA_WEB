@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -12,8 +12,8 @@
 
 <header>
   <div class="logo-marca-area">
-    <img src="logo-nettmi.png" alt="NeTTmi" class="logo-nettmi">
-    <img src="logo-marca.png" alt="EP" class="logo-marca">
+    <img src="img/logo-nettmi.png" alt="NeTTmi" class="logo-nettmi">
+    <img src="img/logo-marca.png" alt="EP" class="logo-marca">
   </div>
   <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
   <nav id="menu-principal">
@@ -28,7 +28,7 @@
 
 <section class="hero" id="inicio">
   <span class="hero-badge">🚕 Pachuca • Plataforma 100% Mexicana</span>
-  <img src="logo-nettmi.png" alt="NeTTmi" class="hero-logo-grande">
+  <img src="img/logo-nettmi.png" alt="NeTTmi" class="hero-logo-grande">
   <h1>NeTTmi <span>Plataforma Digital</span></h1>
   <p>Conecta pasajeros con taxistas autorizados<br>Tarifa clara antes de viajar. Taxistas con documentos vigentes.</p>
   <div class="hero-btns">
@@ -59,7 +59,7 @@
   <p>En 5 pasos ya vas en camino.</p>
   <div class="grid">
     <div class="card paso">
-      <img src="img/paso1-mapa.png" alt="Pide tu taxi" class="paso-img">
+      <img src="img/paso1-mapa.png" alt="Pide tu taxi" class="paso-img" loading="lazy">
       <div class="paso-num">1</div>
       <h3>Pide tu taxi</h3>
       <p>Te muestra tu ubicación exacta en el mapa.</p>
@@ -67,7 +67,7 @@
       <p>Después puntea tu destino y te aparece el importe.</p>
     </div>
     <div class="card paso">
-      <img src="img/paso2-chat.png" alt="Te conecta" class="paso-img">
+      <img src="img/paso2-chat.png" alt="Te conecta" class="paso-img" loading="lazy">
       <div class="paso-num">2</div>
       <h3>Te conecta</h3>
       <p>Te conecta con un taxista autorizado cercano.</p>
@@ -75,13 +75,13 @@
       <p>Te avisa si ya llegó al <b style="color:#FFB800">pin amarillo</b>.</p>
     </div>
     <div class="card paso">
-      <img src="img/paso3-importe.png" alt="Ves el importe" class="paso-img">
+      <img src="img/paso3-importe.png" alt="Ves el importe" class="paso-img" loading="lazy">
       <div class="paso-num">3</div>
       <h3>Ves el importe</h3>
       <p>Ves el importe estimado <b>antes de viajar</b>. Sin sorpresas.</p>
     </div>
     <div class="card paso">
-      <img src="img/paso4-pago.png" alt="Pagas directo" class="paso-img">
+      <img src="img/paso4-pago.png" alt="Pagas directo" class="paso-img" loading="lazy">
       <div class="paso-num">4</div>
       <h3>Pagas directo</h3>
       <p>Pagas <b>DIRECTAMENTE al conductor en efectivo.</b></p>
@@ -89,7 +89,7 @@
   </div>
 
   <div class="card paso horizontal">
-    <img src="img/paso5-califica.png" alt="Califica" class="paso-img-small">
+    <img src="img/paso5-califica.png" alt="Califica" class="paso-img-small" loading="lazy">
     <div>
       <div class="paso-num">5</div>
       <h3>Calificas tu viaje</h3>
@@ -157,30 +157,6 @@
 
 <a class="whats-float" href="https://wa.me/5217713599266?text=Hola%20NeTTmi%2C%20quiero%20pedir%20un%20taxi" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">💬</a>
 
-<script>
-const header = document.querySelector('header');
-const menuToggle = document.querySelector('.menu-toggle');
-const menu = document.querySelector('#menu-principal');
-
-window.addEventListener('scroll', () => {
-  header.classList.toggle('scrolled', window.scrollY > 30);
-});
-
-menuToggle.addEventListener('click', () => {
-  const isOpen = header.classList.toggle('menu-open');
-  menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
-  menuToggle.textContent = isOpen ? '✕' : '☰';
-});
-
-menu.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    header.classList.remove('menu-open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Abrir menú');
-    menuToggle.textContent = '☰';
-  });
-});
-</script>
+<script src="app.js"></script>
 </body>
 </html>

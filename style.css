@@ -9,21 +9,23 @@ html{scroll-behavior:smooth}
 body{background:var(--azul);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h2{color:var(--amarillo);margin-bottom:12px;font-size:28px;font-weight:900;text-align:center;text-transform:uppercase;letter-spacing:.6px}
 h2 + p{text-align:center;color:#DDE2FF;font-size:15px;margin-bottom:24px}
-header{padding:12px 4%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(13,30,138,.92);backdrop-filter:blur(12px);z-index:100;border-bottom:1px solid rgba(255,255,255,.08);transition:padding var(--trans),background var(--trans),box-shadow var(--trans)}
+header{padding:12px 4%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(13,30,138,.92);backdrop-filter:blur(12px);z-index:100;border-bottom:1px solid rgba(255,255,255,.08);transition:padding var(--trans),background var(--trans),box-shadow var(--trans);gap:18px}
 header.scrolled{padding:8px 4%;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .logo-nettmi{height:44px;width:auto;background:#fff;padding:6px 12px;border-radius:12px;object-fit:contain;transition:transform var(--trans)}
 .logo-nettmi:hover{transform:scale(1.05) rotate(-1deg)}
 .logo-marca-area{display:flex;align-items:center;gap:10px}
 .logo-marca{height:40px;width:auto;background:#fff;padding:5px 10px;border-radius:10px;object-fit:contain;transition:transform var(--trans)}
 .logo-marca:hover{transform:scale(1.05)}
-.btn-rojo-small{background:var(--rojo);color:#fff;padding:10px 18px;border-radius:50px;font-weight:800;text-decoration:none;font-size:12.5px;letter-spacing:.3px;transition:all var(--trans)}
+.btn-rojo-small{background:var(--rojo);color:#fff;padding:10px 18px;border-radius:50px;font-weight:800;text-decoration:none;font-size:12.5px;letter-spacing:.3px;transition:all var(--trans);display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
 .btn-rojo-small:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,45,45,.45)}
 .btn-rojo-small:active{transform:scale(.96)}
 nav a{color:#E8EBFF;text-decoration:none;margin:0 12px;font-size:13.5px;font-weight:700;position:relative;transition:color var(--trans)}
 nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--amarillo);transition:width var(--trans)}
 nav a:hover{color:var(--amarillo)}
 nav a:hover::after{width:100%}
-.hero{text-align:center;padding:56px 5% 60px;background:linear-gradient(180deg, rgba(13,30,138,.88), rgba(8,20,94,.96)), url('img/fondo-nettmi.jpg');background-size:cover;background-position:center;animation:heroIn .8s ease both}
+header nav{display:flex;align-items:center;justify-content:center;flex:1}
+.menu-toggle{display:none;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:10px;padding:8px 12px;font-size:22px;line-height:1;cursor:pointer}
+.hero{text-align:center;padding:56px 5% 60px;background:linear-gradient(180deg, rgba(13,30,138,.88), rgba(8,20,94,.96)), url('img/fondo-nettmi.jpg');background-size:cover;background-position:center;animation:heroIn .8s ease both;min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 @keyframes heroIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes pulseAmarillo{0%{box-shadow:0 0 0 0 rgba(255,196,0,.5)}100%{box-shadow:0 0 0 12px rgba(255,196,0,0)}}
@@ -33,6 +35,7 @@ nav a:hover::after{width:100%}
 .hero h1 span{color:var(--amarillo);display:inline-block;animation:float 3s ease-in-out infinite}
 .hero p{font-size:17px;color:#DDE2FF;margin:14px auto 26px;max-width:640px}
 .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-btns a{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
 .btn-rojo{background:var(--rojo);color:#fff;padding:14px 28px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;font-size:14px;box-shadow:0 10px 22px rgba(255,45,45,.28);transition:all var(--trans);position:relative;overflow:hidden}
 .btn-rojo:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 30px rgba(255,45,45,.45)}
 .btn-rojo:active{transform:scale(.97)}
@@ -41,7 +44,7 @@ nav a:hover::after{width:100%}
 .btn-borde{border:1.5px solid var(--amarillo);color:var(--amarillo);padding:13px 26px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;font-size:14px;background:rgba(255,196,0,.06);transition:all var(--trans)}
 .btn-borde:hover{background:var(--amarillo);color:var(--azul-texto);transform:translateY(-3px);box-shadow:0 12px 24px rgba(255,196,0,.3)}
 .hero .sub{margin-top:18px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#AAB0E8}
-section{padding:48px 5%;max-width:1060px;margin:auto}
+section{padding:48px 5%;max-width:1060px;margin:auto;scroll-margin-top:92px}
 .card{background:#fff;color:var(--azul-texto);border-radius:20px;padding:30px;margin:14px 0;box-shadow:var(--sombra);border:1px solid rgba(0,0,0,.04);transition:transform var(--trans),box-shadow var(--trans)}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
 .card.modern{position:relative;overflow:hidden}
@@ -51,7 +54,8 @@ section{padding:48px 5%;max-width:1060px;margin:auto}
 .card:hover .num{transform:rotate(360deg) scale(1.1);background:var(--rojo);color:#fff}
 .card h3{color:var(--azul-texto);margin-bottom:8px;font-size:19px;font-weight:800}
 .card p{color:var(--texto);font-size:15px;line-height:1.65}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.grid .card{min-width:0}
 .grid .card:nth-child(1){animation:cardUp .6s .1s both}
 .grid .card:nth-child(2){animation:cardUp .6s .2s both}
 .grid .card:nth-child(3){animation:cardUp .6s .3s both}
@@ -67,6 +71,9 @@ ul li:before{content:"✓ ";color:var(--rojo);font-weight:900}
 footer{background:var(--azul-oscuro);text-align:center;padding:32px 5%;color:#C9D0FF;font-size:13px;line-height:1.8}
 footer a,.card a{color:var(--rojo);font-weight:800;text-decoration:none;transition:color var(--trans)}
 footer a:hover,.card a:hover{color:var(--azul-texto)}
+.footer-legal{margin:10px 0}
+.footer-legal a{color:#FFC400;margin:0 4px}
+.footer-legal a:hover{color:#fff}
 .paso{overflow:hidden;padding:0 !important;transition:all var(--trans)}
 .paso:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 18px 38px rgba(0,0,0,.22)}
 .paso-img{width:100%;height:180px;object-fit:cover;display:block;transition:transform .6s ease}
@@ -74,44 +81,37 @@ footer a:hover,.card a:hover{color:var(--azul-texto)}
 .paso-num{width:36px;height:36px;background:var(--azul-texto);color:var(--amarillo);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin:16px 0 10px 18px;transition:all var(--trans)}
 .paso:hover .paso-num{background:var(--amarillo);color:var(--azul-texto);transform:scale(1.15)}
 .paso h3{padding:0 18px}
-.paso p{padding:0 18px 6px;font-size:14px}
+.paso p{padding:0 18px 6px;font-size:14px;overflow-wrap:break-word}
 .paso p:last-child{padding-bottom:18px}
 .paso.horizontal{display:flex;align-items:center;gap:18px;padding:20px !important}
 .paso-img-small{width:190px;height:120px;object-fit:cover;border-radius:12px;transition:transform var(--trans)}
 .paso.horizontal:hover .paso-img-small{transform:scale(1.05) rotate(-1deg)}
 .whats-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:200;box-shadow:0 10px 25px rgba(37,211,102,.45);animation:float 2.5s ease-in-out infinite;transition:transform var(--trans)}
 .whats-float:hover{transform:scale(1.12)}
+.btn-descargar{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:16px 25px;background:#168B45;color:#fff;border:1px solid #168B45;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 5px 18px rgba(22,139,69,.25);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn-descargar:hover{background:#116D36;border-color:#116D36;color:#fff;transform:translateY(-3px);box-shadow:0 8px 22px rgba(22,139,69,.32)}
+.btn-descargar:focus-visible{outline:3px solid #FFC400;outline-offset:4px}
+.btn-descargar .icono-descarga{font-size:30px;line-height:1}
+.btn-descargar .texto-descarga{display:flex;flex-direction:column;gap:4px;text-align:left}
+.btn-descargar .texto-descarga strong{font-size:15px}
+.btn-descargar .texto-descarga small{font-size:11px;font-weight:400;color:#e9ffef}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-offset:4px}
+#que-es .card{text-align:center}
+#que-es .card p+p{margin-top:10px}
 @media(max-width:800px){
   nav{display:none}
   .logo-nettmi{height:38px}
   .logo-marca{height:34px}
-  .hero{padding:38px 5% 42px}
+  .hero{padding:38px 5% 42px;min-height:0}
   .hero-logo-grande{height:78px}
   .hero h1{font-size:30px}
   .hero p{font-size:15.5px}
-  .grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr;gap:14px}
   .paso-img{height:160px}
   .paso-img-small{width:100%;height:150px}
   .paso.horizontal{flex-direction:column;align-items:flex-start}
-  section{padding:34px 5%}
+  section{padding:34px 5%;scroll-margin-top:78px}
   h2{font-size:22px}
-}
-
-/* Ajustes de presentación web y navegación adaptable */
-header{gap:18px}
-header nav{display:flex;align-items:center;justify-content:center;flex:1}
-.btn-rojo-small{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
-.menu-toggle{display:none;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:10px;padding:8px 12px;font-size:22px;line-height:1;cursor:pointer}
-.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
-.grid .card{min-width:0}
-.paso p{overflow-wrap:break-word}
-section{scroll-margin-top:92px}
-#que-es .card{text-align:center}
-#que-es .card p+p{margin-top:10px}
-.hero{min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.hero-btns a{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
-a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-offset:4px}
-@media(max-width:800px){
   header{position:sticky;flex-wrap:wrap;gap:10px;padding:10px 4%}
   .menu-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;order:2}
   header nav{display:none;position:absolute;top:100%;left:0;right:0;flex:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 5% 16px;background:rgba(8,20,94,.98);border-top:1px solid rgba(255,255,255,.12);box-shadow:0 16px 24px rgba(0,0,0,.2)}
@@ -119,9 +119,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-o
   header nav a{padding:12px 8px;margin:0;border-bottom:1px solid rgba(255,255,255,.1)}
   .btn-rojo-small{order:3;padding:9px 13px;font-size:11px}
   .logo-marca-area{gap:7px}
-  .grid{grid-template-columns:1fr;gap:14px}
-  .hero{min-height:0}
-  section{scroll-margin-top:78px}
+}
+@media(max-width:600px){
+  .btn-descargar{width:100%;max-width:340px;box-sizing:border-box}
 }
 @media(max-width:420px){
   .logo-nettmi{height:32px;padding:4px 8px}
@@ -131,65 +131,4 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-o
   .hero-btns{width:100%}
   .hero-btns a{width:100%;text-align:center}
   .card{padding:22px}
-}
-
-
-/* DESCARGA DIRECTA DE NETTMI DESDE CLOUDFLARE R2 */
-.btn-descargar {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  padding: 16px 25px;
-  background: #168B45;
-  color: #fff;
-  border: 1px solid #168B45;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: 700;
-  box-shadow: 0 5px 18px rgba(22,139,69,.25);
-  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
-}
-
-.btn-descargar:hover {
-  background: #116D36;
-  border-color: #116D36;
-  color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 22px rgba(22,139,69,.32);
-}
-
-.btn-descargar:focus-visible {
-  outline: 3px solid #FFC400;
-  outline-offset: 4px;
-}
-
-.btn-descargar .icono-descarga {
-  font-size: 30px;
-  line-height: 1;
-}
-
-.btn-descargar .texto-descarga {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  text-align: left;
-}
-
-.btn-descargar .texto-descarga strong {
-  font-size: 15px;
-}
-
-.btn-descargar .texto-descarga small {
-  font-size: 11px;
-  font-weight: 400;
-  color: #e9ffef;
-}
-
-@media (max-width: 600px) {
-  .btn-descargar {
-    width: 100%;
-    max-width: 340px;
-    box-sizing: border-box;
-  }
 }
